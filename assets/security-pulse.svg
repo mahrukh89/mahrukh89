@@ -2,12 +2,12 @@
 <rect width="100%" height="100%" rx="16" fill="#0d1117" stroke="#30363d"/>
 <text x="28" y="42" font-family="Segoe UI,Arial" font-size="23" font-weight="700" fill="#f85149">SOC Pulse · CISA Known Exploited Vulnerabilities</text>
 <text x="28" y="68" font-family="Segoe UI,Arial" font-size="12" fill="#8b949e">Automated public threat-awareness panel · educational portfolio use</text>
-<text x="30" y="108" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-145693</text>
-<text x="190" y="108" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Microsoft Exchange Server</text>
-<text x="30" y="150" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-139934</text>
-<text x="190" y="150" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Microsoft Azure API Management (APIM)</text>
-<text x="30" y="192" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-80325</text>
-<text x="190" y="192" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Ping Identity PingIDM</text>
-<text x="30" y="234" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-80326</text>
-<text x="190" y="234" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Ping Identity PingIDM</text>
-<text x="28" y="266" font-family="Segoe UI,Arial" font-size="12" fill="#8b949e">Updated 2026-12-09 17:15 UTC</text></svg>
+<text x="30" y="108" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-136858</text>
+<text x="190" y="108" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">JetBrains TeamCity</text>
+<text x="30" y="150" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-147577</text>
+<text x="190" y="150" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Fortinet FortiAnalyzer and FortiManager</text>
+<text x="30" y="192" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-0342</text>
+<text x="190" y="192" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Palo Alto Networks PAN-OS</text>
+<text x="30" y="234" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#58a6ff">CVE-2026-23871</text>
+<text x="190" y="234" font-family="Segoe UI,Arial" font-size="14" fill="#c9d1d9">Meta Platforms WhatsApp</text>
+<text x="28" y="266" font-family="Segoe UI,Arial" font-size="12" fill="#8b949e">Updated 2026-12-10 18:49 UTC</text></svg>
